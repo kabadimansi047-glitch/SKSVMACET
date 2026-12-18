@@ -1,0 +1,642 @@
+{
+ "departments": [
+  {
+   "slug": "civil",
+   "name": "Civil Engineering",
+   "page": "https://agadiengcollege.com/civil-engineering/",
+   "faculty": [
+    {
+     "name": "Dr. Swapna Channagoudar",
+     "role": "HOD",
+     "email": "hod.civil@agadiengcollege.com",
+     "phone": "+91 8867617379",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/01/Dr.-Swapna.jpg"
+    },
+    {
+     "name": "Dr. Shivarajkumar Goudar",
+     "role": "Associate Professor",
+     "email": "shivaraj.civil@agadiengcollege.com",
+     "phone": "+91 8123679168",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/01/shivarajkumar.jpg"
+    },
+    {
+     "name": "Mr. Arun Tandi",
+     "role": "Assistant Professor",
+     "email": "arun.civil@agadiengcollege.com",
+     "phone": "+91 9591655705",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/01/arun-tandi.jpg"
+    },
+    {
+     "name": "Mr. Malatesh Suranagi",
+     "role": "Assistant Professor",
+     "email": "maltesh.civil@agadiengcollege.com",
+     "phone": "+91 9743676504",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/01/maltesh-surangi.jpg"
+    },
+    {
+     "name": "Mr. Laxman Patil",
+     "role": "Assistant Professor",
+     "email": "laxman.civil@agadiengcollege.com",
+     "phone": "+91 9591655705",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/01/laxman-patil.jpg"
+    },
+    {
+     "name": "Mr. Rajendra Shetra",
+     "role": "Assistant Professor",
+     "email": "rajendra.civil@agadiengcollege.com",
+     "phone": "+91 8867617379",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/01/rajendra.jpg"
+    },
+    {
+     "name": "Mr. Manjunath Malavalli",
+     "role": "Assistant Professor",
+     "email": "manjunath.civil@agadiengcollege.com",
+     "phone": "+91 8970621530",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2025/06/manjunath-civil.jpeg"
+    }
+   ]
+  },
+  {
+   "slug": "cse",
+   "name": "Computer Science & Engineering",
+   "page": "https://agadiengcollege.com/computer-science-engineering/",
+   "faculty": [
+    {
+     "name": "Dr. Parashuram Baraki",
+     "role": "Professor",
+     "email": "parashuram.baraki@gmail.com",
+     "phone": "+91 9686042385",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2025/12/dr-parashuram-baraki-e1767089044139.jpeg"
+    },
+    {
+     "name": "Dr. S. Poongodi",
+     "role": "Professor",
+     "email": "poongodi.cse@agadiengcollege.com",
+     "phone": "+91 8695644553",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2026/07/Dr.-S-poongodi.jpeg"
+    },
+    {
+     "name": "Dr. Arun A. Kumbi",
+     "role": "Associate Professor & HOD",
+     "email": "arun.cse@agadiengcollege.com",
+     "phone": "+91 8095791205",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/02/Arun-K.jpg"
+    },
+    {
+     "name": "Mr. Vikram Shirol",
+     "role": "Assistant Professor",
+     "email": "hod.cse@agadiengcollege.com",
+     "phone": "+91 9880728834",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/02/Vikram-S.jpg"
+    },
+    {
+     "name": "Mr. Shrikant Jogar",
+     "role": "Assistant Professor",
+     "email": "shrikanth.cse@agadiengcollege.com",
+     "phone": "+91 9902790185",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/02/Srikant-J.jpg"
+    },
+    {
+     "name": "Mr. Basavaraj Muragod",
+     "role": "Assistant Professor",
+     "email": "basavaraj.cse@agadiengcollege.com",
+     "phone": "+91 8884062317",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/02/Basavaraj-M.jpg"
+    },
+    {
+     "name": "Mrs. Rajeshwari Gamanagatti",
+     "role": "Assistant Professor",
+     "email": "rajeshwari.cse@agadiengcollege.com",
+     "phone": "+91 9591316573",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/02/Rajeshwari-G.jpg"
+    },
+    {
+     "name": "Mr. Anil Narayanpur",
+     "role": "Assistant Professor",
+     "email": "anil.cse@agadiengcollege.com",
+     "phone": "+91 8217658281",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/02/Anil-N.jpg"
+    },
+    {
+     "name": "Mr. Nagaraj Baradeli",
+     "role": "Assistant Professor",
+     "email": "nagaraj.cse@agadiengcollege.com",
+     "phone": "+91 7996972715",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/02/Nagaraj-B.jpg"
+    },
+    {
+     "name": "Mr. Shrikanth Malligawad",
+     "role": "Assistant Professor",
+     "email": "shrikanthm.cse@agadiengcollege.com",
+     "phone": "+91 9035528726",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2025/06/shrikanthm-cse.jpeg"
+    },
+    {
+     "name": "Mr. Jagadish Kotagi",
+     "role": "Assistant Professor",
+     "email": "jagadish.cse@agadiengcollege.com",
+     "phone": "+91 9916865653",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2026/01/jagadish-kotagi.jpeg"
+    },
+    {
+     "name": "Mrs. Sunita Halagatti",
+     "role": "Assistant Professor",
+     "email": "sunita.cse@agadiengcollege.com",
+     "phone": "+91 9902772151",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2026/02/sunita-halagatti-cse-e1777356432646.jpeg"
+    },
+    {
+     "name": "Ms. Meghana",
+     "role": "Assistant Professor",
+     "email": "meghana.cse@agadiengcollege.com",
+     "phone": "+91 8088097066",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2026/04/meghana-cse-e1777356580897.jpeg"
+    }
+   ]
+  },
+  {
+   "slug": "aiml",
+   "name": "CSE (AI & ML)",
+   "page": "https://agadiengcollege.com/ai-ml/",
+   "faculty": [
+    {
+     "name": "Dr. Shivarajkumar Hiremath",
+     "role": "Assoc. Professor & HOD",
+     "email": "hod.aiml@agadiengcollege.com",
+     "phone": "+91 9538012218",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/02/Shivaraj-H.jpg"
+    },
+    {
+     "name": "Dr. Raghavendra A",
+     "role": "Assoc. Professor",
+     "email": "raghavendra.aiml@agadiengcollege.com",
+     "phone": "+91 9902780879",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2026/02/dr-raghavendra.jpeg"
+    },
+    {
+     "name": "Mr. Prakash Hongal",
+     "role": "Assistant Professor",
+     "email": "prakash.aiml@agadiengcollege.com",
+     "phone": "+91 9611527383",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/02/Prakash-H.jpg"
+    },
+    {
+     "name": "Dr. Gnanavel P",
+     "role": "Assistant Professor",
+     "email": "gnanavel.aiml@agadiengcollege.com",
+     "phone": "+91 9976167667",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2026/08/gnanavel.jpeg"
+    }
+   ]
+  },
+  {
+   "slug": "eee",
+   "name": "Electrical & Electronics Engineering",
+   "page": "https://agadiengcollege.com/electrical-electronics-engineering/",
+   "faculty": [
+    {
+     "name": "Dr. R. M. Patil",
+     "role": "Professor & HOD",
+     "email": "hod.eee@agadiengcollege.com",
+     "phone": "+91 9975052933",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/02/Dr.-R-M-Patil.jpg"
+    },
+    {
+     "name": "Mr. Iranna Makarabbi",
+     "role": "Assistant Professor",
+     "email": "iranna.eee@agadiengcollege.com",
+     "phone": "+91 8867701426",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/07/iranna-makarabbi.png"
+    },
+    {
+     "name": "Mr. Manjunath Hombal",
+     "role": "Assistant Professor",
+     "email": "manjunath.eee@agadiengcollege.com",
+     "phone": "+91 9886178019",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/02/Manjunath-H.jpg"
+    },
+    {
+     "name": "Mrs. Pratima Kadekar",
+     "role": "Assistant Professor",
+     "email": "pratima.eee@agadiengcollege.com",
+     "phone": "+91 9449751452",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/02/Prathima-K.jpg"
+    },
+    {
+     "name": "Mrs. Shridevi Ganiger",
+     "role": "Assistant Professor",
+     "email": "shridevig.eee@agadiengcollege.com",
+     "phone": "+91 8105572501",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/02/Shridevi-G.jpg"
+    },
+    {
+     "name": "Mr. Shivalingappa D R",
+     "role": "Assistant Professor",
+     "email": "shivalingappa.eee@agadiengcollege.com",
+     "phone": "+91 9663338639",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/02/Shivalingappa.jpeg"
+    },
+    {
+     "name": "Mr. Keshav Negalur",
+     "role": "Assistant Professor",
+     "email": "keshav.eee@agadiengcollege.com",
+     "phone": "+91 9886644507",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2025/06/keshav-eee.jpeg"
+    },
+    {
+     "name": "Mrs. Manjula Rathod",
+     "role": "Assistant Professor",
+     "email": "manjula.eee@agadiengcollege.com",
+     "phone": "+91 9686324386",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2025/09/manjula-rathod.jpeg"
+    },
+    {
+     "name": "Mrs. Shivaleela S Konnur",
+     "role": "Assistant Professor",
+     "email": "shivaleela.eee@agadiengcollege.com",
+     "phone": "+91 8971869462",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2026/09/mrs-shivaleela.jpeg"
+    }
+   ]
+  },
+  {
+   "slug": "ece",
+   "name": "Electronics & Communication Engineering",
+   "page": "https://agadiengcollege.com/electronics-communication-engineering/",
+   "faculty": [
+    {
+     "name": "Dr. Santosh Bujari",
+     "role": "HOD",
+     "email": "hod.ece@agadiengcollege.com",
+     "phone": "+91 9449375371",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/02/Dr.-Suresh-B.jpg"
+    },
+    {
+     "name": "Dr. Subhas Meti",
+     "role": "Professor",
+     "email": "subhash.ece@agadiengcollege.com",
+     "phone": "+91 9845675725",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/02/Dr.Subhash-M.jpg"
+    },
+    {
+     "name": "Dr. Shashidhar P. K.",
+     "role": "Associate Professor",
+     "email": "shashidhar.ece@agadiengcollege.com",
+     "phone": "+91 9742445955",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/02/Shashidar-P-K.jpg"
+    },
+    {
+     "name": "Mr. Kiran Kotin",
+     "role": "Assistant Professor",
+     "email": "kiran.ece@agadiengcollege.com",
+     "phone": "+91 9986943239",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/02/Kiran-k.jpg"
+    },
+    {
+     "name": "Mr. Basavaraj Soratur",
+     "role": "Assistant Professor",
+     "email": "basavaraj.ece@agadiengcollege.com",
+     "phone": "+91 9742708070",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/02/Basavaraj-S.jpg"
+    },
+    {
+     "name": "Mr. Manjunathraddi Bentur",
+     "role": "Assistant Professor",
+     "email": "manjunath.ece@agadiengcollege.com",
+     "phone": "+91 8867707197",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/02/Manjunathraddi-B.jpg"
+    },
+    {
+     "name": "Mr. Amarappa Pagi",
+     "role": "Assistant Professor",
+     "email": "amarappa.ece@agadiengcollege.com",
+     "phone": "+91 9663338639",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/02/Amarappa-P.jpg"
+    },
+    {
+     "name": "Mr. Niranjan Shettar",
+     "role": "Assistant Professor",
+     "email": "niranjan.ece@agadiengcollege.com",
+     "phone": "+91 9900997978",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2025/06/niranjan-ece-e1750922796759.jpeg"
+    },
+    {
+     "name": "Mr. Arunakumar S B",
+     "role": "Assistant Professor",
+     "email": "arunakumar.ece@agadiengcollege.com",
+     "phone": "+91 9448121772",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2025/06/arunakumar-ece.jpeg"
+    },
+    {
+     "name": "Mr. Chandramouli Joshi",
+     "role": "Assistant Professor",
+     "email": "chndramouli.ece@agadiengcollege.com",
+     "phone": "+91 9739173237",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2025/06/chandramouli-ece-2.jpeg"
+    },
+    {
+     "name": "Mrs. Anupama Hongal",
+     "role": "Assistant Professor",
+     "email": "anupama.ece@agadiengcollege.com",
+     "phone": "+91 9739173237",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2025/09/Anupama-ECE.jpeg"
+    },
+    {
+     "name": "Mr. Ramesh Ashtekar",
+     "role": "Assistant Professor",
+     "email": "ramesh.ece@agadiengcollege.com",
+     "phone": "+91 9738929769",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2026/10/ramesh-ashtekar.jpeg"
+    }
+   ]
+  },
+  {
+   "slug": "ise",
+   "name": "Information Science & Engineering",
+   "page": "https://agadiengcollege.com/information-science-engineering/",
+   "faculty": [
+    {
+     "name": "Dr. Arunkumar Joshi",
+     "role": "Assoc. Professor & HOD",
+     "email": "hod.ise@agadiengcollege.com",
+     "phone": "+91 9663579700",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/02/Dr.-Arun-J.jpg"
+    },
+    {
+     "name": "Mrs. Pratima Mahapurush",
+     "role": "Assistant Professor",
+     "email": "pratima.ise@agadiengcollege.com",
+     "phone": "+91 9845789768",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2025/09/Prathima-ECE.jpeg"
+    },
+    {
+     "name": "Mr. Shambulingappa H. S.",
+     "role": "Assistant Professor",
+     "email": "shambulingappa.ise@agadiengcollege.com",
+     "phone": "+91 9686634981",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/02/Shambulingappa.jpg"
+    },
+    {
+     "name": "Mr. Ravikumar Chawhan",
+     "role": "Assistant Professor",
+     "email": "ravikumarc.ise@agadiengcollege.com",
+     "phone": "+91 9900997978",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2025/12/ravikumar-chavanise.jpeg"
+    },
+    {
+     "name": "Mrs. Ashwini Gouripur",
+     "role": "Assistant Professor",
+     "email": "ashwini.ise@agadiengcollege.com",
+     "phone": "+91 7022953946",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2025/09/Ashwini-ISE.jpeg"
+    },
+    {
+     "name": "Mr. Hareesha Harogoppa",
+     "role": "Assistant Professor",
+     "email": "harisha.ise@agadiengcollege.com",
+     "phone": "+91 9743616694",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2025/09/WhatsApp-Image-2025-09-22-at-5.26.19-PM.jpeg"
+    },
+    {
+     "name": "Mr. Sangamesh Ulavappanavar",
+     "role": "Assistant Professor",
+     "email": "sangamesh.ise@agadiengcollege.com",
+     "phone": "+91 9740785038",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2025/12/sangamesh-ise.jpg"
+    },
+    {
+     "name": "Mr. Suresh Aralelimath",
+     "role": "Assistant Professor",
+     "email": "suresh.ise@agadiengcollege.com",
+     "phone": "+91 8867678886",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2026/04/suresh-ise-1-e1777355188594.jpeg"
+    }
+   ]
+  },
+  {
+   "slug": "mech",
+   "name": "Mechanical Engineering",
+   "page": "https://agadiengcollege.com/mechanical-engineering/",
+   "faculty": [
+    {
+     "name": "Dr. Sreenivasa R",
+     "role": "Associate Professor & HOD",
+     "email": "hod.mech@agadiengcollege.com",
+     "phone": "+91 7760382464",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2026/11/sreenivasa.jpeg"
+    },
+    {
+     "name": "Dr. Kallesh S S",
+     "role": "Associate Professor",
+     "email": "kallesh.mech@agadiengcollege.com",
+     "phone": "+91 9902743739",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2026/11/kallesh.jpeg"
+    },
+    {
+     "name": "Mr. Somappa Navalagund",
+     "role": "Assistant Professor",
+     "email": "somappa.mech@agadiengcollege.com",
+     "phone": "+91 9900173851",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2026/11/somappa.jpeg"
+    },
+    {
+     "name": "Mr. Mukunda Dabair",
+     "role": "Assistant Professor",
+     "email": "mukunda.mech@agadiengcollege.com",
+     "phone": "+91 9945709175",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2026/11/mukund.jpeg"
+    },
+    {
+     "name": "Mr. Ravi Duragannavar",
+     "role": "Assistant Professor",
+     "email": "ravi.mech@agadiengcollege.com",
+     "phone": "+91 8904504543",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2026/11/ravi-d.jpeg"
+    },
+    {
+     "name": "Mr. Satishkumar L",
+     "role": "Assistant Professor",
+     "email": "satishkumar.mech@agadiengcollege.com",
+     "phone": "+91 8722742496",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2025/06/satishkumar-mech.jpeg"
+    },
+    {
+     "name": "Mr. Girish S Halli",
+     "role": "Assistant Professor",
+     "email": "girish.mech@agadiengcollege.com",
+     "phone": "+91 9945564813",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2025/09/WhatsApp-Image-2025-09-10-at-11.01.12-AM.jpeg"
+    },
+    {
+     "name": "Mr. Naveenkumar P",
+     "role": "Assistant Professor",
+     "email": "naveenkumar.mech@agadiengcollege.com",
+     "phone": "+91 9110675451",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2026/11/naveen-kumar-p.jpeg"
+    }
+   ]
+  },
+  {
+   "slug": "fye",
+   "name": "First Year Engineering",
+   "page": "https://agadiengcollege.com/first-year-engineering/",
+   "faculty": [
+    {
+     "name": "Dr. Girish Yatinahalli",
+     "role": "Associate Professor & First Year Coordinator",
+     "email": "girish.math@agadiengcollege.com",
+     "phone": "+91 9844950991",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/06/Dr.-Girish-Y.jpg"
+    },
+    {
+     "name": "Dr. Mahesh Akki",
+     "role": "Assistant Professor",
+     "email": "mahesh.gs@agadiengcollege.com",
+     "phone": "+91 8867188085",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2025/05/WhatsApp-Image-2025-05-10-at-10.40.49-AM.jpeg"
+    },
+    {
+     "name": "Mr. S. N. Gondkar",
+     "role": "Assistant Professor",
+     "email": "shreenivas.phys@agadiengcollege.com",
+     "phone": "+91 7676694684",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/06/Gondkar.jpg"
+    },
+    {
+     "name": "Mr. D. B. Badigannavar",
+     "role": "Assistant Professor",
+     "email": "dayanand.phys@agadiengcollege.com",
+     "phone": "+91 7829756069",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/06/Dyananad-B.jpg"
+    },
+    {
+     "name": "Mr. Somashekar C. K.",
+     "role": "Assistant Professor",
+     "email": "somashekar.math@agadiengcollege.com",
+     "phone": "+91 9449121196",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/06/s-c-kerimani.jpg"
+    },
+    {
+     "name": "Mr. J. Yallappa",
+     "role": "Assistant Professor",
+     "email": "yallappa.gs@agadiengcollege.com",
+     "phone": "+91 9844725017",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/06/Yallappa.jpg"
+    },
+    {
+     "name": "Mr. Shanmukh G.",
+     "role": "Assistant Professor",
+     "email": "shanmukh.gs@agadiengcollege.com",
+     "phone": "+91 8951162100",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/06/Shanmukha-G.jpg"
+    },
+    {
+     "name": "Ms. Savitri Wali",
+     "role": "Assistant Professor",
+     "email": "savitri.math@agadiengcollege.com",
+     "phone": "+91 8748941836",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/06/Savitri.jpg"
+    },
+    {
+     "name": "Ms. Geeta Byati",
+     "role": "Assistant Professor",
+     "email": "geeta.math@agadiengcollege.com",
+     "phone": "+91 9449121196",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2024/06/Geeta.jpg"
+    },
+    {
+     "name": "Ms. Renuka Kadiwal",
+     "role": "Assistant Professor",
+     "email": "renuka.math@agadiengcollege.com",
+     "phone": "",
+     "photo": "https://agadiengcollege.com/wp-content/uploads/2026/11/renuka.jpeg"
+    }
+   ]
+  }
+ ],
+ "alumni": [
+  {
+   "name": "Vinay Vastrad",
+   "role": "Principal Product Manager, Siemens, UK",
+   "photo": "https://agadiengcollege.com/wp-content/uploads/2023/11/vinay-vastrad-2.jpg",
+   "quote": "SKSVMACET lays a solid foundation for a successful career in engineering and beyond, fostering technical excellence, innovation and leadership."
+  },
+  {
+   "name": "Madhav Kulkarni",
+   "role": "Software Firmware Engineer Specialist (DevOps), HP Inc.",
+   "photo": "https://agadiengcollege.com/wp-content/uploads/2023/11/madhav-1-2.jpg",
+   "quote": "The support and commitment of the teachers made me the person I am today. I cherish each day of my four years in the hostel."
+  },
+  {
+   "name": "Anushree Kini",
+   "role": "Talent Acquisition, Meta (Facebook)",
+   "photo": "https://agadiengcollege.com/wp-content/uploads/2023/11/anushree-1-1.jpg",
+   "quote": "The staff is very supportive, from the principal to the bus drivers. The college gave us ample opportunities in life."
+  },
+  {
+   "name": "Nayana Hosur",
+   "role": "MSc. Business Intelligence and Data Science, Germany",
+   "photo": "https://agadiengcollege.com/wp-content/uploads/2023/12/WhatsApp-Image-2023-11-19-at-2.13.49-PM.jpeg",
+   "quote": "We did not just learn technology; we mastered the art of handling anything, and are well-equipped to succeed internationally."
+  }
+ ],
+ "officeBearers": [
+  {
+   "name": "Vinay C. Vastrad",
+   "designation": "Application Engineer @ Mentor Graphics, Bangalore",
+   "position": "President"
+  },
+  {
+   "name": "Shivaraj U. Hiremath",
+   "designation": "Assistant Professor, SKSVMACET, Laxmeshwar",
+   "position": "Vice President"
+  },
+  {
+   "name": "Naveen B. Kulkarni",
+   "designation": "Assistant Professor, Dayanand Sagar College of Engineering, Bangalore",
+   "position": "Secretary"
+  },
+  {
+   "name": "Nagaraj V. Telkar",
+   "designation": "Assistant Professor, TCE, Gadag",
+   "position": "Joint Secretary"
+  },
+  {
+   "name": "Pradeep S. Jakaraddi",
+   "designation": "Assistant Professor, Amrita Vishwa Vidyapeetham, Bangalore",
+   "position": "Treasurer"
+  }
+ ],
+ "gallery": [
+  {
+   "title": "Civil Engineering",
+   "image": "https://agadiengcollege.com/wp-content/uploads/2023/10/cvl4.jpg",
+   "category": "Department"
+  },
+  {
+   "title": "Computer Science & Engineering",
+   "image": "https://agadiengcollege.com/wp-content/uploads/2023/10/cse1.jpg",
+   "category": "Department"
+  },
+  {
+   "title": "Electrical & Electronics Engineering",
+   "image": "https://agadiengcollege.com/wp-content/uploads/2023/10/eee2.jpg",
+   "category": "Department"
+  },
+  {
+   "title": "Electronics & Communication Engineering",
+   "image": "https://agadiengcollege.com/wp-content/uploads/2023/10/eee1.jpg",
+   "category": "Department"
+  },
+  {
+   "title": "Information Science & Engineering",
+   "image": "https://agadiengcollege.com/wp-content/uploads/2023/10/ise1.jpg",
+   "category": "Department"
+  },
+  {
+   "title": "Mechanical Engineering",
+   "image": "https://agadiengcollege.com/wp-content/uploads/2023/10/mech1.jpg",
+   "category": "Department"
+  }
+ ]
+}
